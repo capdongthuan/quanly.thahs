@@ -1,0 +1,6 @@
+{
+  "name": "Quản lý đối tượng chấp hành án hình sự tại cộng đồng",
+  "description": "Phần mềm quản lý đối tượng chấp hành án hình sự tại cộng đồng (Án treo, Cải tạo không giam giữ), phân loại hàng tháng, kiểm danh kiểm diện, định vị và xuất báo cáo Word, Excel.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
